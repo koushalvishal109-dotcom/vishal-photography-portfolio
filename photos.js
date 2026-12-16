@@ -28,7 +28,7 @@ window.PORTFOLIO_PHOTOS = [
   {src:"01-misty-ridge-village.webp",thumb:"thumbnails/01-misty-ridge-village.webp",width:2400,height:1350,title:"Village on a Misty Ridge",caption:"The village slowly appearing as the mist lifts.",collection:"Nepal: Hills and Fields",key:"nepal",alt:"A village below misty hills in Nepal"},
   {src:"02-cow-in-the-fields.webp",thumb:"thumbnails/02-cow-in-the-fields.webp",width:2400,height:1350,title:"A Cow in the Fields",caption:"No hurry here, just a field and a quiet moment.",collection:"Nepal: Hills and Fields",key:"nepal",alt:"A cow grazing in open green fields"},
   {src:"03-valley-of-fog.webp",thumb:"thumbnails/03-valley-of-fog.webp",width:2400,height:1800,title:"Valley of Fog",caption:"Some mornings are made of nothing but mist.",collection:"Nepal: Hills and Fields",key:"nepal",alt:"A valley layered with mist and distant hills"},
-  {src:"04-town-and-dog.webp",thumb:"thumbnails/04-town-and-dog.webp",width:1800,height:2400,title:"Town and Dog",caption:"A small observer above the rooftops.",collection:"Nepal: Hills and Fields",key:"nepal",alt:"A dog in the foreground with a hillside town in the distance"}
+  {src:"04-town-and-dog.webp",thumb:"thumbnails/04-town-and-dog.webp",width:1800,height:2400,title:"Town and Dog",caption:"A small observer above the rooftops.",collection:"Nepal: Hills and Fields",key:"nepal",alt:"A dog in the foreground with a hillside town in the distance"},
 
   {src:"assam-01-on-the-sandbank.webp",thumb:"assam-01-on-the-sandbank.webp",width:1500,height:2000,title:"On the Sandbank",caption:"A cow grazes on the sandy riverbank, with people walking in the distance.",collection:"Assam — River, Fields & Everyday Life",key:"assam",alt:"A brown cow grazes on a sandy riverbank, with people walking in the distance."},
   {src:"assam-02-boats-at-the-edge.webp",thumb:"assam-02-boats-at-the-edge.webp",width:1500,height:2000,title:"Boats at the Edge",caption:"Two wooden boats rest beside pale sand at the edge of a blue river.",collection:"Assam — River, Fields & Everyday Life",key:"assam",alt:"Two wooden boats rest beside pale sand at the edge of a blue river."},
@@ -38,7 +38,6 @@ window.PORTFOLIO_PHOTOS = [
   {src:"assam-06-paddy-fields.webp",thumb:"assam-06-paddy-fields.webp",width:1500,height:2000,title:"Paddy Fields",caption:"Ripening paddy plants fill the foreground, with trees and haze in the distance.",collection:"Assam — River, Fields & Everyday Life",key:"assam",alt:"Ripening paddy plants fill the foreground, with trees and haze in the distance."},
   {src:"assam-07-among-the-paddy.webp",thumb:"assam-07-among-the-paddy.webp",width:1500,height:2000,title:"Among the Paddy",caption:"A downward view of rice plants, with a pair of shoes visible at the bottom of the frame.",collection:"Assam — River, Fields & Everyday Life",key:"assam",alt:"A downward view of mature rice plants and golden grain heads, with a pair of shoes visible at the bottom of the frame."},
   {src:"assam-08-rice-in-detail.webp",thumb:"assam-08-rice-in-detail.webp",width:1500,height:2000,title:"Rice in Detail",caption:"A close-up of golden rice grains and long green leaves.",collection:"Assam — River, Fields & Everyday Life",key:"assam",alt:"A close-up of golden rice grains hanging from mature stalks among green leaves."}
-
 ];
 
 window.PORTFOLIO_COLLECTIONS = [
